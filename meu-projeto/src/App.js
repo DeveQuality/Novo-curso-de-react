@@ -1,5 +1,7 @@
 import logo from './logo.svg';
 import './App.css';
+import HelloWord from './componentes/HelloWord';
+import Botao from './componentes/Botao';
 
 function App() {
 
@@ -15,6 +17,9 @@ function App() {
 
       <p>Nome : {name}</p>
       <p>Em maiusculas : {upper}</p>
+
+      <HelloWord/>
+      <Botao/>
     </div>
   );
 }
